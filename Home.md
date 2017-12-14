@@ -7,5 +7,5 @@ You can reference the steps in this tutorial from the repository to get a better
 ### What will be covered in this tutorial
 1. [How particles are treated in the engine](https://github.com/pamtdoh/TutorialParticleSystem/wiki/1.-How-particles-are-treated-in-the-engine)
 2. [Creating a block that emits a particle](https://github.com/pamtdoh/TutorialParticleSystem/wiki/2.-Creating-a-block-that-emits-a-particle)
-3. Creating your own particle effect
+3. [Creating your own particle effect](https://github.com/pamtdoh/TutorialParticleSystem/wiki/3.-Creating-your-own-particle-effect)
 

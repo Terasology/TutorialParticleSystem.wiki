@@ -5,7 +5,7 @@ Prerequisites: You should have your workspace ready with Terasology in Eclipse o
 You can reference the steps in this tutorial from the repository to get a better picture.
 
 ### What will be covered in this tutorial
-1. How particles are treated in the engine
+1. [How particles are treated in the engine](https://github.com/pamtdoh/TutorialParticleSystem/wiki/How-particles-are-treated-in-the-engine)
 2. Creating a block that will emit a particle
 3. Creating your own particle effect
 
